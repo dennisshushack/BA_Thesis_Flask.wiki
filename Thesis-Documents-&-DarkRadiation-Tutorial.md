@@ -1,4 +1,4 @@
-# Wiki Bachelor Thesis:
+# Documents Bachelor Thesis & DarkRadiation Tutorial
 
 Links to the files (including Ransomware):
 https://mega.nz/file/wCEFjboA#WmegrE9up9PO9Yj1BI_xzRZx0gslWuYZ0w57mtVE7dw
